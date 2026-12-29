@@ -1,0 +1,6 @@
+# 모던필라테스 분당정자점 — robots.txt
+# https://modernjeongja.github.io/
+User-agent: *
+Allow: /
+
+Sitemap: https://modernjeongja.github.io/sitemap.xml
