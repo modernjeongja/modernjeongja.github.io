@@ -283,12 +283,14 @@
 
     /* ============ 원장 소개 ============ */
     .director { background: var(--sage-50); }
-    .director-grid { display: grid; grid-template-columns: .82fr 1.18fr; gap: 72px; align-items: center; }
+    .director-grid { display: grid; grid-template-columns: 1fr 1.08fr; gap: 60px; align-items: center; }
     .director-photo { margin: 0; border-radius: 30px; overflow: hidden; box-shadow: var(--shadow); background: var(--sage-100); }
-    .director-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 40%; }
-    .director-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 0 0 22px; padding-bottom: 20px; border-bottom: 1px solid var(--line-strong); }
-    .director-name strong { font-family: var(--font-serif); font-weight: 700; font-size: 1.55rem; color: var(--ink); }
-    .director-name span { font-size: 14px; color: var(--muted); }
+    .director-photo img { width: 100%; height: auto; }
+    .director-profile { display: flex; align-items: center; gap: 18px; margin: 0 0 24px; padding: 14px 20px 14px 14px; border-radius: 24px; background: var(--surface); border: 1px solid var(--line-strong); box-shadow: var(--shadow-soft); }
+    .director-profile img { flex: none; width: 108px; height: 108px; border-radius: 20px; object-fit: cover; object-position: center top; }
+    .director-profile strong { display: block; font-family: var(--font-serif); font-weight: 700; font-size: 1.5rem; line-height: 1.32; color: var(--ink); }
+    .director-name { margin: 0; }
+    .director-profile span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.5; color: var(--muted); }
     .director-copy > p { margin: 0 0 8px; color: var(--ink-soft); }
     .check-list { list-style: none; padding: 0; margin-top: 26px; display: grid; gap: 13px; }
     .check-list li { display: flex; align-items: flex-start; gap: 12px; font-weight: 500; font-size: 15.5px; color: var(--ink); }
@@ -296,6 +298,41 @@
       content: ""; flex: none; width: 20px; height: 20px; margin-top: 4px; border-radius: 50%;
       background: var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.2 4.2L19 7'/%3E%3C/svg%3E") center / 12px 12px no-repeat;
     }
+
+    /* ============ 원장 이력·자격 ============ */
+    .director-history { margin-top: 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
+    .cred-card { padding: 30px 30px 28px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+    .cred-title { margin: 0 0 18px; font-weight: 600; font-size: 1.18rem; line-height: 1.4; letter-spacing: -0.015em; color: var(--ink); }
+    .cred-list { list-style: none; padding: 0; display: grid; gap: 11px; }
+    .cred-list li { position: relative; padding-left: 17px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); }
+    .cred-list li::before { content: ""; position: absolute; left: 0; top: .64em; width: 6px; height: 6px; border-radius: 50%; background: var(--olive); }
+    .cred-note { color: var(--muted); font-size: 13.5px; }
+    .cred-tag { display: inline-block; min-width: 32px; margin-right: 8px; padding: 1px 8px; border-radius: 999px; background: var(--sage-50); border: 1px solid var(--sage-100); font-size: 12.5px; font-weight: 600; line-height: 1.5; color: var(--sage); text-align: center; }
+    .cred-tag--now { background: var(--sage); border-color: var(--sage); color: #fff; }
+    .cred-edu { grid-column: 1 / -1; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+    .cred-edu summary { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; padding: 24px 30px; cursor: pointer; list-style: none; }
+    .cred-edu summary::-webkit-details-marker { display: none; }
+    .cred-edu-title { font-family: var(--font-serif); font-weight: 600; font-size: 1.18rem; line-height: 1.4; letter-spacing: -0.015em; color: var(--ink); }
+    .cred-edu-count { padding: 2px 11px; border-radius: 999px; background: var(--sage-50); border: 1px solid var(--sage-100); font-size: 12.5px; font-weight: 600; color: var(--sage); }
+    .cred-edu-hint { font-size: 13px; color: var(--muted); }
+    .cred-edu summary::after { content: ""; margin-left: auto; width: 9px; height: 9px; border-right: 2px solid var(--sage); border-bottom: 2px solid var(--sage); transform: rotate(45deg) translateY(-2px); transition: transform .2s; }
+    .cred-edu[open] summary::after { transform: rotate(-135deg) translateY(-2px); }
+    .cred-edu summary:hover .cred-edu-title { color: var(--sage-dark); }
+    .edu-list { list-style: none; margin: 0; padding: 22px 30px 30px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 28px; border-top: 1px solid var(--line); }
+    .edu-list li { position: relative; padding-left: 16px; font-size: 14.4px; line-height: 1.55; color: var(--ink-soft); }
+    .edu-list li::before { content: ""; position: absolute; left: 0; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--olive); }
+    .edu-list strong { display: block; font-weight: 600; color: var(--ink); }
+    .edu-list span { display: block; margin-top: 1px; font-size: 13.2px; color: var(--muted); }
+
+    /* ============ 스튜디오 · 수업 실제 사진 ============ */
+    .studio { background: var(--bg); }
+    .studio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; align-items: stretch; }
+    .studio-item { margin: 0; display: flex; flex-direction: column; border-radius: 26px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-soft); }
+    .studio-item img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; object-position: center top; background: var(--sage-100); }
+    .studio-item figcaption { margin-top: auto; padding: 17px 22px 19px; border-top: 1px solid var(--line); font-size: 14.6px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
+    .studio-item--logo { justify-content: center; gap: 18px; padding: 30px; background: var(--sage-50); border-color: var(--sage-100); }
+    .studio-item--logo img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center; border-radius: 16px; box-shadow: 0 18px 36px -24px rgba(36, 41, 35, .45); background: transparent; }
+    .studio-item--logo figcaption { margin-top: 0; padding: 0; border-top: 0; text-align: center; color: var(--sage-dark); }
 
     /* ============ 공식 YouTube 영상 ============ */
     .videos { background: var(--surface); }
@@ -451,8 +488,10 @@
       .videos-grid { gap: 18px; }
       .trial-steps { grid-template-columns: repeat(2, 1fr); }
       .services-grid { grid-template-columns: repeat(2, 1fr); }
-      .director-grid { grid-template-columns: 1fr; gap: 44px; }
-      .director-photo { max-width: 440px; margin-inline: auto; }
+      .director-grid { grid-template-columns: 1fr; gap: 40px; }
+      .director-photo { max-width: 620px; margin-inline: auto; }
+      .director-history { margin-top: 48px; }
+      .studio-grid { gap: 18px; }
       .info-grid { grid-template-columns: 1fr 1fr; }
       .info-card--price { grid-column: 1 / -1; }
       .review-grid { grid-template-columns: 1fr; gap: 40px; }
@@ -487,6 +526,7 @@
       .mobile-cta .btn { padding: 13px 10px; font-size: 14.5px; }
       .header-cta .btn-primary { display: none; }
       .videos-grid { grid-template-columns: 1fr; gap: 16px; }
+      .edu-list { grid-template-columns: 1fr; gap: 10px; }
     }
 
     @media (max-width: 620px) {
@@ -527,7 +567,16 @@
       .service { padding: 26px 22px 24px; }
       .poster .container { width: calc(100% - 24px); }
       .poster-figure { border-radius: 20px; }
-      .director-name { margin-bottom: 18px; padding-bottom: 16px; }
+      .director-profile { gap: 14px; padding: 12px 16px 12px 12px; border-radius: 20px; margin-bottom: 20px; }
+      .director-profile img { width: 86px; height: 86px; border-radius: 16px; }
+      .director-profile strong { font-size: 1.3rem; }
+      .director-history { margin-top: 34px; grid-template-columns: 1fr; gap: 12px; }
+      .cred-card { padding: 24px 22px 22px; }
+      .cred-edu summary { padding: 20px 22px; }
+      .edu-list { padding: 18px 22px 22px; }
+      .studio-grid { grid-template-columns: 1fr; gap: 14px; }
+      .studio-item img { aspect-ratio: auto; height: auto; }
+      .studio-item--logo { padding: 16px; gap: 14px; }
       .info-grid { grid-template-columns: 1fr; gap: 12px; }
       .info-card { padding: 28px 22px; }
       .review-card { padding: 30px 24px 26px; border-radius: 24px; }
@@ -563,7 +612,12 @@
     "image": [
       "https://modernjeongja.github.io/assets/hero-real.jpg",
       "https://modernjeongja.github.io/assets/modern-pilates-poster.jpg",
-      "https://modernjeongja.github.io/assets/director-reformer.jpg"
+      "https://modernjeongja.github.io/assets/director-teaching.jpg",
+      "https://modernjeongja.github.io/assets/director-profile.jpg",
+      "https://modernjeongja.github.io/assets/studio-01.jpg",
+      "https://modernjeongja.github.io/assets/studio-02.jpg",
+      "https://modernjeongja.github.io/assets/studio-03.jpg",
+      "https://modernjeongja.github.io/assets/studio-04.jpg"
     ],
     "url": "https://modernjeongja.github.io/",
     "telephone": "+82-10-4094-2821",
@@ -597,7 +651,48 @@
       "@type": "Person",
       "name": "김나경",
       "alternateName": "나경 원장",
-      "jobTitle": "원장"
+      "jobTitle": "원장",
+      "image": "https://modernjeongja.github.io/assets/director-profile.jpg",
+      "description": "모던필라테스 분당정자점 원장. 체육학과 전공. Modern Pilates International Instructor, APMA 국제 강사(호주 APMA 공식 교육 기관), MPI 모던필라테스 인증강사(2023, 2024). 전) 필라테스 연구소, 전) 모던필라테스 분당수내점, 현) 모던필라테스 분당정자점 원장.",
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "자격사항", "name": "Modern Pilates International Instructor" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "자격사항", "name": "APMA 국제 강사 (호주 APMA 공식 교육 기관)" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "자격사항", "name": "MPI 모던필라테스 인증강사 (2023, 2024)" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "자격사항", "name": "체육학과 전공" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "MPI international certification of instructor 1, 2, 3", "description": "기초 해부학, 기능 해부학, 질환학" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "산전 산후 필라테스 특성화 과정", "description": "Modern Pilates Method for Pregnancy" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "Musculoskeletal Anatomy Series - Kinesiology", "description": "관절운동" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "Musculoskeletal Anatomy Series - Myology", "description": "근육" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "System change process" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "Understanding of Leg malalignment - Genu varum and Genu valgum", "description": "O, X 다리에 대한 이해와 적용" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "소도구 필라테스", "description": "오버볼, 짐볼, 보수, 밴드" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "Sling exercise for Pilates", "description": "슬링 필라테스" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "Foot and Ankle Functional Improvement With Modern Pilates Method", "description": "발과 발목 기능 향상 전략법 - MPI 모던필라테스 메소드" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "Pilates for Youths", "description": "아동과 청소년을 위한 필라테스" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "척추 측만증 필라테스 1, 2", "description": "MPI Method for Scoliosis" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "Clinical application of functional anatomy", "description": "기능 해부학의 임상적 적용" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "MPI Fascia Contrology - Fundamental Course", "description": "근막 조절학" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "Movement & Stretching - Hip joint", "description": "무브먼트 & 스트레칭 - 엉덩관절" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "교육 이수", "name": "MPI PATHOLOGY FOR PILATES - Rotator Cuff & Lower Back Pain", "description": "통증 개선 필라테스 - 어깨 및 허리" }
+      ],
+      "knowsAbout": [
+        "기초 해부학",
+        "기능 해부학",
+        "질환학",
+        "관절운동",
+        "근육",
+        "산전·산후 필라테스",
+        "O, X 다리 정렬",
+        "소도구 필라테스",
+        "슬링 필라테스",
+        "발과 발목 기능 향상",
+        "아동·청소년 필라테스",
+        "척추 측만증 필라테스",
+        "기능 해부학의 임상적 적용",
+        "근막 조절학",
+        "엉덩관절 무브먼트·스트레칭",
+        "어깨·허리 통증 개선 필라테스"
+      ]
     },
     "areaServed": [
       { "@type": "Place", "name": "정자동" },
@@ -973,26 +1068,115 @@
 
     <!-- ============ 원장 소개 ============ -->
     <section id="director" class="section director" aria-labelledby="directorTitle">
-      <div class="container director-grid">
-        <figure class="director-photo">
-          <img src="assets/director-reformer.jpg" width="778" height="972" loading="lazy" decoding="async"
-               alt="모던필라테스 분당정자점 나경 원장 실제 리포머 동작 사진">
-        </figure>
+      <div class="container">
+        <div class="director-grid">
+          <figure class="director-photo">
+            <img src="assets/director-teaching.jpg" width="856" height="725" loading="lazy" decoding="async"
+                 alt="회원 상태를 세심하게 확인하며 1:1 수업을 지도하는 모던필라테스 분당정자점 나경 원장 실제 사진">
+          </figure>
 
-        <div class="director-copy">
-          <p class="section-label">원장 소개</p>
-          <h2 id="directorTitle" class="serif">원장이 직접,<br>1:1로 가르칩니다.</h2>
-          <p class="director-name"><strong>나경 원장</strong><span>모던필라테스 분당정자점 원장 · 1인 운영</span></p>
-          <p>
-            모던필라테스 분당정자점은 나경 원장이 1인 운영하는 1:1 필라테스 스튜디오입니다.
-            모든 수업을 원장이 직접 진행하며, 몸 상태와 오늘 컨디션에 맞춰 범위와 강도를 조절합니다.
-          </p>
-          <ul class="check-list">
-            <li>1인 운영 · 원장 직접 1:1 맞춤 수업</li>
-            <li>몸 상태를 먼저 체크, 오늘 컨디션에 맞는 범위부터</li>
-            <li>불편한 동작은 억지로 반복하지 않고, 다른 자세에서 먼저 편하게</li>
-            <li>원래 하던 동작도 편안해지도록</li>
-          </ul>
+          <div class="director-copy">
+            <p class="section-label">원장 소개</p>
+            <h2 id="directorTitle" class="serif">원장이 직접,<br>1:1로 가르칩니다.</h2>
+            <div class="director-profile">
+              <img src="assets/director-profile.jpg" width="1000" height="1000" loading="lazy" decoding="async"
+                   alt="흰색 MODERN PILATES 티셔츠를 입고 미소 짓는 모던필라테스 분당정자점 나경 원장 공식 프로필 사진">
+              <div class="director-name"><strong>나경 원장</strong><span>모던필라테스 분당정자점 원장 · 1인 운영</span></div>
+            </div>
+            <p>
+              모던필라테스 분당정자점은 나경 원장이 1인 운영하는 1:1 필라테스 스튜디오입니다.
+              모든 수업을 원장이 직접 진행하며, 몸 상태와 오늘 컨디션에 맞춰 범위와 강도를 조절합니다.
+            </p>
+            <ul class="check-list">
+              <li>1인 운영 · 원장 직접 1:1 맞춤 수업</li>
+              <li>몸 상태를 먼저 체크, 오늘 컨디션에 맞는 범위부터</li>
+              <li>불편한 동작은 억지로 반복하지 않고, 다른 자세에서 먼저 편하게</li>
+              <li>원래 하던 동작도 편안해지도록</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="director-history">
+          <article class="cred-card">
+            <h3 class="cred-title serif">자격사항</h3>
+            <ul class="cred-list">
+              <li>Modern Pilates International Instructor</li>
+              <li>APMA 국제 강사 <span class="cred-note">(호주 APMA 공식 교육 기관)</span></li>
+              <li>MPI 모던필라테스 인증강사 (2023, 2024)</li>
+              <li>체육학과 전공</li>
+            </ul>
+          </article>
+
+          <article class="cred-card">
+            <h3 class="cred-title serif">경력사항</h3>
+            <ul class="cred-list">
+              <li><span class="cred-tag">전</span>필라테스 연구소</li>
+              <li><span class="cred-tag">전</span>모던필라테스 분당수내점</li>
+              <li><span class="cred-tag cred-tag--now">현</span>모던필라테스 분당정자점 원장</li>
+            </ul>
+          </article>
+
+          <details class="cred-edu">
+            <summary>
+              <span class="cred-edu-title">교육 이수</span>
+              <span class="cred-edu-count">15개 과정</span>
+              <span class="cred-edu-hint">눌러서 전체 보기</span>
+            </summary>
+            <ol class="edu-list">
+              <li><strong>MPI international certification of instructor 1, 2, 3</strong><span>기초 해부학, 기능 해부학, 질환학</span></li>
+              <li><strong>산전 산후 필라테스 특성화 과정</strong><span>Modern Pilates Method for Pregnancy</span></li>
+              <li><strong>Musculoskeletal Anatomy Series - Kinesiology</strong><span>관절운동</span></li>
+              <li><strong>Musculoskeletal Anatomy Series - Myology</strong><span>근육</span></li>
+              <li><strong>System change process</strong></li>
+              <li><strong>Understanding of Leg malalignment - Genu varum and Genu valgum</strong><span>O, X 다리에 대한 이해와 적용</span></li>
+              <li><strong>소도구 필라테스</strong><span>오버볼, 짐볼, 보수, 밴드</span></li>
+              <li><strong>Sling exercise for Pilates</strong><span>슬링 필라테스</span></li>
+              <li><strong>Foot and Ankle Functional Improvement With Modern Pilates Method</strong><span>발과 발목 기능 향상 전략법 - MPI 모던필라테스 메소드</span></li>
+              <li><strong>Pilates for Youths</strong><span>아동과 청소년을 위한 필라테스</span></li>
+              <li><strong>척추 측만증 필라테스 1, 2</strong><span>MPI Method for Scoliosis</span></li>
+              <li><strong>Clinical application of functional anatomy</strong><span>기능 해부학의 임상적 적용</span></li>
+              <li><strong>MPI Fascia Contrology - Fundamental Course</strong><span>근막 조절학</span></li>
+              <li><strong>Movement &amp; Stretching - Hip joint</strong><span>무브먼트 &amp; 스트레칭 - 엉덩관절</span></li>
+              <li><strong>MPI PATHOLOGY FOR PILATES - Rotator Cuff &amp; Lower Back Pain</strong><span>통증 개선 필라테스 - 어깨 및 허리</span></li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 스튜디오 · 수업 실제 사진 ============ -->
+    <section id="studio" class="section studio" aria-labelledby="studioTitle">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label">스튜디오 · 실제 사진</p>
+          <h2 id="studioTitle" class="serif">실제 공간과 수업의 순간</h2>
+          <p class="section-sub">네이버 블로그에 올린 모던필라테스 분당정자점의 실제 스튜디오와 1:1 수업 사진입니다.</p>
+        </div>
+
+        <div class="studio-grid">
+          <figure class="studio-item">
+            <img src="assets/studio-01.jpg" width="900" height="1350" loading="lazy" decoding="async"
+                 alt="캐딜락 타워와 리포머, 체어가 놓인 모던필라테스 분당정자점 스튜디오 전경. 한 사람이 양손을 깍지 껴 위로 뻗어 스트레칭하는 뒷모습">
+            <figcaption>1:1 전용 스튜디오 전경</figcaption>
+          </figure>
+
+          <figure class="studio-item">
+            <img src="assets/studio-02.jpg" width="900" height="1200" loading="lazy" decoding="async"
+                 alt="MODERN PILATES 로고 월이 있는 스튜디오에서 리포머에 앉은 회원의 동작을 지도하는 나경 원장 1:1 수업 실제 사진">
+            <figcaption>나경 원장 1:1 맞춤 수업</figcaption>
+          </figure>
+
+          <figure class="studio-item">
+            <img src="assets/studio-03.jpg" width="900" height="1350" loading="lazy" decoding="async"
+                 alt="캐딜락 타워와 체어, 리포머가 놓인 스튜디오에서 두 팔을 위로 뻗어 스트레칭하는 모습">
+            <figcaption>기구별 맞춤 움직임 공간</figcaption>
+          </figure>
+
+          <figure class="studio-item studio-item--logo">
+            <img src="assets/studio-04.jpg" width="900" height="676" loading="lazy" decoding="async"
+                 alt="MODERN PILATES International 로고와 조셉 필라테스 문구가 새겨진 스튜디오 벽면">
+            <figcaption>MODERN PILATES International</figcaption>
+          </figure>
         </div>
       </div>
     </section>
