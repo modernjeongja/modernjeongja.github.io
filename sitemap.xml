@@ -11,24 +11,16 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://modernjeongja.github.io/assets/hero-studio.png</image:loc>
-      <image:title>모던필라테스 분당정자점 스튜디오 이미지</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://modernjeongja.github.io/assets/posture-check.png</image:loc>
-      <image:title>필라테스 박스에 앉아 정렬을 확인하는 모습 일러스트</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://modernjeongja.github.io/assets/breathing.png</image:loc>
-      <image:title>매트에 누워 편안하게 호흡하는 모습 일러스트</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://modernjeongja.github.io/assets/reformer-back.png</image:loc>
-      <image:title>리포머에 앉아 어깨와 등을 세운 뒷모습 사진</image:title>
+      <image:loc>https://modernjeongja.github.io/assets/hero-real.jpg</image:loc>
+      <image:title>화이트 리포머 위에서 동작하는 모던필라테스 분당정자점 나경 원장 실제 사진</image:title>
     </image:image>
     <image:image>
       <image:loc>https://modernjeongja.github.io/assets/modern-pilates-poster.jpg</image:loc>
       <image:title>모던필라테스 공식 포스터</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://modernjeongja.github.io/assets/director-reformer.jpg</image:loc>
+      <image:title>모던필라테스 분당정자점 나경 원장 실제 리포머 동작 사진</image:title>
     </image:image>
   </url>
 </urlset>
