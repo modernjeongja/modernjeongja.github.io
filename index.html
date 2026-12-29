@@ -410,13 +410,13 @@
     .review-stats { display: flex; flex-wrap: wrap; gap: 14px 40px; padding-bottom: 4px; }
     .review-stat strong { display: block; font-family: var(--font-serif); font-weight: 700; font-size: 1.9rem; line-height: 1.2; color: #fff; }
     .review-stat span { display: block; margin-top: 4px; font-size: 13.5px; color: #C9D6C0; }
-    .review-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-    .review-card { margin: 0; display: flex; flex-direction: column; padding: 34px 34px 28px; border-radius: 26px; background: var(--cream); color: var(--ink); box-shadow: 0 30px 60px -36px rgba(0, 0, 0, .45); }
-    .review-tag { align-self: flex-start; margin-bottom: 18px; padding: 5px 13px; border-radius: 999px; background: var(--sage-50); border: 1px solid var(--sage-100); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; line-height: 1.5; color: var(--sage); }
-    .review-card blockquote { margin: 0 0 22px; font-family: var(--font-serif); font-weight: 500; font-size: 1.08rem; line-height: 1.8; letter-spacing: -0.015em; color: var(--ink); }
+    .review-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review-card { margin: 0; display: flex; flex-direction: column; padding: 30px 28px 24px; border-radius: 24px; background: var(--cream); color: var(--ink); box-shadow: 0 30px 60px -36px rgba(0, 0, 0, .45); }
+    .review-tag { align-self: flex-start; margin-bottom: 16px; padding: 4px 11px; border-radius: 999px; background: var(--sage-50); border: 1px solid var(--sage-100); font-size: 12px; font-weight: 700; letter-spacing: .02em; line-height: 1.5; color: var(--sage); }
+    .review-card blockquote { margin: 0 0 20px; font-family: var(--font-serif); font-weight: 500; font-size: 1.02rem; line-height: 1.76; letter-spacing: -0.015em; color: var(--ink); }
     .review-card blockquote p { margin: 0; }
     .review-card blockquote p + p { margin-top: 8px; }
-    .review-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
+    .review-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.8px; line-height: 1.55; color: var(--muted); }
     .review-foot a { color: var(--sage); font-weight: 600; border-bottom: 1px solid var(--sage-100); white-space: nowrap; }
     .review-foot a:hover { border-color: var(--sage); }
 
@@ -506,6 +506,7 @@
       .info-grid { grid-template-columns: 1fr 1fr; }
       .info-card--price { grid-column: 1 / -1; }
       .review-head { grid-template-columns: 1fr; gap: 24px; align-items: start; }
+      .review-cards { grid-template-columns: repeat(2, 1fr); }
       .location-grid { grid-template-columns: 1fr; gap: 36px; }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
       .footer-brand { grid-column: 1 / -1; }
@@ -1348,6 +1349,18 @@
           </figure>
 
           <figure class="review-card">
+            <span class="review-tag">필라테스 입문 · 컨디션 체크</span>
+            <blockquote>
+              <p>“다른 곳도 가봐서 해봤는데 이 선생님만큼 몸 컨디션을 신경 써주시면서 수업해주시는 분이 잘 없더라고요.”</p>
+              <p>필라테스를 처음 하시는 분이라면 입문하기 좋을 것 같다는 말씀도 남겨주셨어요.</p>
+            </blockquote>
+            <figcaption class="review-foot">
+              <span>2026.10 · 필라테스 입문자 후기 (네이버 블로그)</span>
+              <a href="https://blog.naver.com/modern_jeongja/224439219437" target="_blank" rel="noopener noreferrer">블로그 후기 보기 →</a>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card">
             <span class="review-tag">직장인 · 만성 통증</span>
             <blockquote>
               <p>“항상 아프다는 말을 달고 사는데 상담도 저에게 맞춰서 프로그램 진행해주셔서 좋았어요.”</p>
@@ -1380,6 +1393,17 @@
             <figcaption class="review-foot">
               <span>2026.2 · 허리 통증 4개월 후기 (네이버 블로그)</span>
               <a href="https://blog.naver.com/modern_jeongja/224180592106" target="_blank" rel="noopener noreferrer">블로그 후기 보기 →</a>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card">
+            <span class="review-tag">초5 자세 교정 · 성장기</span>
+            <blockquote>
+              <p>“저희 아이가 자세가 너무 안 좋아서 필라테스를 시작했는데요, 지금은 모델처럼 자세도 예뻐지고 키도 컸어요~ 운동 싫어하던 아이가 운동을 좋아하게 됐고, 원장님을 제일 좋아한답니다~💗”</p>
+            </blockquote>
+            <figcaption class="review-foot">
+              <span>2025.9 · 초5 자세 교정 후기 (네이버 블로그)</span>
+              <a href="https://blog.naver.com/modern_jeongja/223996118239" target="_blank" rel="noopener noreferrer">블로그 후기 보기 →</a>
             </figcaption>
           </figure>
         </div>
