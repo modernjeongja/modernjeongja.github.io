@@ -30,12 +30,12 @@
   <meta property="og:url" content="https://modernjeongja.github.io/">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="화이트 캐딜락 위에서 동작하는 모던필라테스 분당정자점 실제 사진">
+  <meta property="og:image:alt" content="자세교정 통증완화 MODERN PILATES International 표지와 1:1 수업을 지도하는 모던필라테스 분당정자점 실제 사진">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="모던필라테스 분당정자점 | 정자동·정자역 1:1 재활·자세 교정 필라테스">
   <meta name="twitter:description" content="다른 강사 배정 없이 1인 원장이 직접 가르치는 1:1 맞춤 수업. 몸 상태를 먼저 체크하고, 오늘 컨디션에 맞는 범위부터 천천히 시작합니다.">
   <meta name="twitter:image" content="https://modernjeongja.github.io/assets/og-cover.jpg">
-  <meta name="twitter:image:alt" content="화이트 캐딜락 위에서 동작하는 모던필라테스 분당정자점 실제 사진">
+  <meta name="twitter:image:alt" content="자세교정 통증완화 MODERN PILATES International 표지와 1:1 수업을 지도하는 모던필라테스 분당정자점 실제 사진">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23556B55'/%3E%3Cpath d='M16 25c0-7.5 4-13.5 10-16.5-.5 7.5-4 12.8-10 16.5Z' fill='%23FAF8F4'/%3E%3Cpath d='M16 25c0-7-3.8-12.2-10-14.8.5 6.8 4 11.6 10 14.8Z' fill='%23C9D8BE'/%3E%3C/svg%3E">
   <link rel="preload" as="image" href="assets/hero-real.jpg" fetchpriority="high">
@@ -184,8 +184,8 @@
     .hero-points li::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--olive); flex: none; }
 
     .hero-media { position: relative; }
-    .hero-photo { margin: 0; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); background: var(--sage-100); }
-    .hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1440 / 967; object-fit: cover; object-position: center; }
+    .hero-photo { margin: 0; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); background: #EFE1D9; }
+    .hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; }
     .hero-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 18px; }
     .hero-badge {
       border-radius: 18px; background: rgba(255, 253, 248, .95);
@@ -396,6 +396,20 @@
     }
     .trial-note strong { color: var(--sage-dark); font-weight: 700; }
 
+    /* ============ 성장기 자세 전후 비교 ============ */
+    .posture-compare {
+      margin: 26px auto 0; max-width: 880px; padding: 30px 30px 26px;
+      border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line);
+      box-shadow: 0 18px 40px -32px rgba(36, 41, 35, .28);
+    }
+    .posture-compare-head { text-align: center; margin-bottom: 20px; }
+    .posture-compare-kicker { margin: 0 0 8px; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; color: var(--olive); }
+    .posture-compare h3 { margin: 0; font-family: var(--font-serif); font-weight: 600; font-size: 1.3rem; line-height: 1.45; letter-spacing: -0.015em; color: var(--ink); }
+    .posture-compare-media { margin: 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--sage-50); }
+    .posture-compare-media img { display: block; width: 100%; height: auto; aspect-ratio: 900 / 600; object-fit: cover; object-position: center; }
+    .posture-compare figcaption { margin: 18px 4px 0; font-size: 14.2px; line-height: 1.78; color: var(--muted); text-align: center; }
+    .posture-compare figcaption strong { color: var(--ink-soft); font-weight: 700; }
+
     /* ============ 이용 안내 ============ */
     .info-grid { display: grid; grid-template-columns: 1.22fr .9fr .9fr; gap: 18px; align-items: stretch; }
     .info-card { padding: 34px 30px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
@@ -597,6 +611,11 @@
       .video-meta { padding: 18px 18px 20px; }
       .trial-steps { grid-template-columns: 1fr; gap: 12px; }
       .trial-steps li { padding: 24px 20px 22px; }
+      .posture-compare { padding: 20px 14px 18px; border-radius: 20px; }
+      .posture-compare-head { margin-bottom: 14px; }
+      .posture-compare h3 { font-size: 1.15rem; }
+      .posture-compare-media { border-radius: 14px; }
+      .posture-compare figcaption { margin: 14px 2px 0; font-size: 13.6px; }
       .services-grid { grid-template-columns: 1fr; gap: 12px; }
       .service { padding: 26px 22px 24px; }
       .disk-card { padding: 26px 22px 24px; }
@@ -985,8 +1004,8 @@
 
         <div class="hero-media">
           <figure class="hero-photo">
-            <img src="assets/hero-real.jpg" width="1440" height="967" fetchpriority="high"
-                 alt="화이트 캐딜락 위에서 동작하는 모던필라테스 분당정자점 실제 사진">
+            <img src="assets/hero-real.jpg" width="1280" height="1280" fetchpriority="high"
+                 alt="‘자세교정 통증완화 MODERN PILATES International’ 표지 아래에서 회원의 다리를 잡고 1:1 수업을 지도하는 모던필라테스 분당정자점 실제 사진">
           </figure>
           <div class="hero-badges">
             <div class="hero-badge hero-badge--tag">1:1 · 1인 원장 직강</div>
@@ -1352,6 +1371,21 @@
             <p>몇 회 수업이 끝날 때마다 다시 사진을 찍어, 시간이 지나며 달라진 몸과 자세를 함께 비교합니다.</p>
           </li>
         </ol>
+
+        <figure class="posture-compare" aria-labelledby="postureCompareTitle">
+          <div class="posture-compare-head">
+            <p class="posture-compare-kicker">성장기 자세 기록</p>
+            <h3 id="postureCompareTitle" class="serif">성장기 1:1 수업 전후 비교</h3>
+          </div>
+          <div class="posture-compare-media">
+            <img src="assets/kids-before-after.jpg" width="900" height="600" loading="lazy" decoding="async"
+                 alt="성장기 회원이 옆모습과 뒷모습으로 서 있는 자세를 수업 전·후로 비교한 4컷 사진. 각 컷에 빨간 세로 기준선이 그어져 있고, 기준선에 맞춘 몸의 정렬 변화가 보이며 얼굴은 가림 처리되어 있습니다.">
+          </div>
+          <figcaption>
+            왼쪽 두 컷은 <strong>옆모습</strong>, 오른쪽 두 컷은 <strong>뒷모습</strong>의 수업 전·후 기록입니다. 빨간 세로선은 센터 중앙 기준선으로, 정규 1:1 성장기 자세 수업을 거치며 기준선에 맞춘 서 있는 자세의 정렬이 어떻게 달라지는지 같은 각도에서 비교한 사진입니다. 얼굴은 초상권 보호를 위해 가렸습니다.
+          </figcaption>
+        </figure>
+
         <p class="trial-note"><strong>1:1 체험 레슨 50분</strong> · 예약과 문의는 네이버 예약, 전화 010-4094-2821, 네이버 톡톡으로 편하게 해 주세요.</p>
       </div>
     </section>

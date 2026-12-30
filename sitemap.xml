@@ -7,12 +7,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://modernjeongja.github.io/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://modernjeongja.github.io/assets/hero-real.jpg</image:loc>
-      <image:title>화이트 캐딜락 위에서 동작하는 모던필라테스 분당정자점 실제 사진</image:title>
+      <image:title>자세교정 통증완화 MODERN PILATES International 표지와 1:1 수업을 지도하는 모던필라테스 분당정자점 실제 사진</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://modernjeongja.github.io/assets/kids-before-after.jpg</image:loc>
+      <image:title>성장기 회원의 옆모습·뒷모습 자세 수업 전·후 비교 4컷 사진 (얼굴 가림 처리)</image:title>
     </image:image>
     <image:image>
       <image:loc>https://modernjeongja.github.io/assets/modern-pilates-poster.jpg</image:loc>
